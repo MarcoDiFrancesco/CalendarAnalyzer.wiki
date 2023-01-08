@@ -4,6 +4,11 @@
 
 ---
 
+[Get calendar link](Get-calendar-link)
+- How do I download directly from Google Calendar the ICS?
+
+---
+
 **[Extra](Extra)**
 - Code structure visualization</br>
 
