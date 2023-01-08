@@ -1,13 +1,6 @@
 ## Chores
 
 <details>
-<summary>Clean</summary>
-- bathroom<br>
-- kitchen<br>
-- car<br>
-</details>
-
-<details>
 <summary>Organization</summary>
 - bank payments, paypal, pec<br>
 - expense tracking proje<br>
@@ -53,7 +46,22 @@
 - fix car, clean car<br>
 - sew<br>
 - wrap presents<br>
+- clean: bathroom, kitchen<br>
 </details>
+
+## Commute
+
+Bike<br>
+Bus<br>
+Car<br>
+Train<br>
+
+<details>
+<summary>Scooter</summary>
+- ryde
+</details>
+
+Walk<br>
 
 ## Eat
 
@@ -77,9 +85,25 @@
 
 ## Entertainment
 
+Cinema<br>
+Game<br>
+Movie<br>
+
+<details>
+<summary>TV</summary>
+<i>If not watching movie</i>
+</details>
+
 <details>
 <summary>YouTube</summary>
 - Twitch<br>
+</details>
+
+## Personal care
+
+<details>
+<summary>Shower</summary>
+- Dress up after shower<br>
 </details>
 
 ## Personal development
@@ -98,7 +122,7 @@
 
 <details>
 <summary>Learn</summary>
-<i>Non-typing on the keyboard learning</i>
+<i>Non-typing on the keyboard learning</i><br>
 - non-university courses: machine learning, leet code<br>
 - seminar, workshop, fbk courses<br>
 - muse museum<br>
@@ -130,38 +154,15 @@
 - hacktoberfest<br>
 </details>
 
-## Personal care
-
-<details>
-<summary>Shower</summary>
-- Dress up after shower<br>
-</details>
-
 ## Spare time
 
-<details>
-<summary>Relax</summary>
-- walk: if not commute<br>
-- boat<br>
-- beach<br>
-- blood donation, medical examination, hair cut: if not talking or using the phone<br>
-- listen to graduation of a friend<br>
-- music: not podcast<br>
-- think: lie on the sofa<br>
-- spa, sauna if not taking<br>
-</details>
+Call Susanna<br>
 
 <details>
-<summary>Talk</summary>
-- call<br>
-- help a friend: if not study, personal development<br>
-- help dad<br>
-- help neighbor<br>
-- car: with friends<br>
-- vaccine with friends<br>
-- medical examination: taking with doctor<br>
-- play: with snow balls<br>
-- play: with board game<br>
+<summary>Memories</summary>
+- watch photos<br>
+- watch old videos<br>
+- management of old videos<br>
 </details>
 
 <details>
@@ -177,11 +178,48 @@
 </details>
 
 <details>
-<summary>Memories</summary>
-- watch photos<br>
-- watch old videos<br>
-- management of old videos<br>
+<summary>Relax</summary>
+- walk: if not commute<br>
+- boat<br>
+- beach<br>
+- blood donation, medical examination, hair cut: if not talking or using the phone<br>
+- listen to graduation of a friend<br>
+- music: not podcast<br>
+- think: lie on the sofa<br>
+- spa, sauna if not taking<br>
 </details>
+
+<details>
+<summary>Sleep</summary>
+<i>If during the day</i><br>
+</details>
+
+
+<details>
+<summary>Talk</summary>
+- call<br>
+- help a friend: if not study, personal development<br>
+- help dad<br>
+- help neighbor<br>
+- car: with friends<br>
+- vaccine with friends<br>
+- medical examination: taking with doctor<br>
+- play: with snow balls<br>
+- play: with board game<br>
+</details>
+
+
+
+## Sport
+Beach volleyball<br>
+Bike<br>
+Bouldering<br>
+Dance<br>
+Gym<br>
+Ping pong<br>
+Run<br>
+Ski<br>
+Workout<br>
 
 <!--
 <details>
