@@ -45,9 +45,11 @@
 
 ## Commute
 
+<i>If not talking with anyone, otherwise it is preceded by 'Spare Time → Talk'</i>
+
 <b>Bike</b><br>
 <b>Bus</b><br>
-<b>Car</b><br>
+<b>Car</b>
 <b>Train</b><br>
 <b>Scooter</b>
 - ryde
@@ -56,7 +58,7 @@
 
 ## Eat
 
-<i>Meals include wash dishes if the two things are sequential</i>
+<i>Meals include wash dishes if the two things are sequential (either beofore or later)</i>
 
 <b>Breakfast</b>
 - brunch, snack (if before 12:00)<br>
@@ -70,9 +72,9 @@
 
 ## Entertainment
 
-Cinema<br>
-Game<br>
-Movie<br>
+<b>Cinema</b><br>
+<b>Game</b><br>
+<b>Movie</b><br>
 
 <b>TV</b>
 - <i>If not watching movie</i>
@@ -127,7 +129,7 @@ Movie<br>
 
 ## Spare time
 
-Call Susanna<br>
+<b>Call Susanna</b><br>
 
 <b>Memories</b>
 - watch photos<br>
@@ -155,7 +157,7 @@ Call Susanna<br>
 - spa, sauna if not taking<br>
 
 <b>Sleep</b>
-<i>If during the day</i><br>
+- <i>If during the day</i><br>
 
 
 <b>Talk</b>
@@ -174,6 +176,8 @@ Call Susanna<br>
 ## Sport
 <b>Beach volleyball</b><br>
 <b>Bike</b><br>
+- <i>Done for sport, not commuting</i>
+
 <b>Bouldering</b><br>
 <b>Dance</b><br>
 <b>Gym</b><br>
@@ -182,8 +186,3 @@ Call Susanna<br>
 <b>Ski</b><br>
 <b>Workout</b><br>
 - Gym
-
-<!--
-<b>TOREPLACE</b>
-- TOREPLACE<br>
--->
