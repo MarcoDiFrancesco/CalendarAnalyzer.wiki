@@ -24,10 +24,9 @@
 - gym plan<br>
 
 <b>Shop</b>
-- groceries (grocery)<br>
-- online shopping<br>
-  - ikea<br>
-- amazon return, refund, warranty<br>
+- groceries: grocery<br>
+- online shopping: ikea<br>
+- amazon: return, refund, warranty<br>
 - game purchase<br>
 - sell, shipping<br>
 
