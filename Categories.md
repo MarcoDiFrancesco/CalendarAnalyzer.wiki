@@ -1,46 +1,46 @@
 ## Chores
 
 <b>Organization</b>
-- bank payments, paypal, pec<br>
-- expense tracking project<br>
-- investment: if not learning new notions<br>
-- taxes<br>
-- isee, borsa di studio<br>
-- email: if not related to any subject or project<br>
-- apartment search, check, house search<br>
-- internship, stage<br>
-- job interview<br>
 - account management<br>
-- trip organization, flixbus, train tickets<br>
-- rental cars<br>
-- book vaccine, health, vaccine<br>
-- post office: poste<br>
-- exam management<br>
-- master, eit<br>
-- enroll graduation, thesis<br>
-- ski pass documents<br>
+- apartment search, check, house search<br>
+- bank payments, paypal, pec<br>
 - birthday organization<br>
-- propositi<br>
+- book vaccine, health, vaccine<br>
+- email: if not related to any subject or project<br>
+- enroll graduation, thesis<br>
+- exam management<br>
+- expense tracking project<br>
 - gym plan<br>
+- internship, stage<br>
+- investment: if not learning new notions<br>
+- isee, borsa di studio<br>
+- job interview<br>
+- master, eit<br>
+- post office: poste<br>
+- propositi<br>
+- rental cars<br>
+- ski pass documents<br>
+- taxes<br>
+- trip organization, flixbus, train tickets<br>
 
 <b>Shop</b>
-- groceries: grocery<br>
-- online shopping: ikea<br>
 - amazon: return, refund, warranty<br>
 - game purchase<br>
+- groceries: grocery<br>
+- online shopping: ikea<br>
 - sell, shipping<br>
 
 <b>Tidy up</b>
-- preparation: if far from breakfast or more than 30 mins<br>
-- house, tidy up room<br>
-- dressing table, wash dishes: if isolated from meals<br>
-- fix something in the house<br>
-- wash or hang clothes, washing machine<br>
-- hang up mirrors<br>
-- fix car, clean car<br>
-- sew<br>
-- wrap presents<br>
 - clean: bathroom, kitchen<br>
+- dressing table, wash dishes: if isolated from meals<br>
+- fix car, clean car<br>
+- fix something in the house<br>
+- hang up mirrors<br>
+- house, tidy up room<br>
+- preparation: if far from breakfast or more than 30 mins<br>
+- sew<br>
+- wash or hang clothes, washing machine<br>
+- wrap presents<br>
 
 ## Commute
 
@@ -105,33 +105,33 @@
 
 <b>Learn</b>
 - <i>Non-typing on the keyboard learning</i><br>
-- non-university courses: machine learning, leet code<br>
-- seminar, workshop, fbk courses<br>
-- muse museum<br>
-- read<br>
-- podcast<br>
-- trading, investment articles<br>
 - economy<br>
+- muse museum<br>
+- non-university courses: machine learning, leet code<br>
+- podcast<br>
+- read<br>
+- seminar, workshop, fbk courses<br>
+- trading, investment articles<br>
 
 <b>Linux</b>
 - <i>Everything related to typing while learning, including little projects, excluding for leet code.</i>
 - code: coding language, not related to a project<br>
-- git: not only reading<br>
-- collab, heroku, firebase, twilio<br>
-- ublock<br>
-- python, docker<br>
-- script<br>
 - android: coding<br>
-- program setup: obsidian, zotero<br>
 - apply film wrap<br>
+- collab, heroku, firebase, twilio<br>
 - fix computer (fix physically the computer)<br>
-- windows<br>
-- router<br>
+- git: not only reading<br>
+- hacktoberfest<br>
+- internet setup<br>
 - keyboard: mount, type<br>
 - mouse: setup, not refund<br>
-- internet setup<br>
+- program setup: obsidian, zotero<br>
+- python, docker<br>
 - raspberry: for smaller projects or network setup<br>
-- hacktoberfest<br>
+- router<br>
+- script<br>
+- ublock<br>
+- windows<br>
 
 ## Spare time
 
@@ -139,43 +139,43 @@
 - <i>If in presence 'Spare time → Talk'</i>
 
 <b>Memories</b>
-- watch photos<br>
-- watch old videos<br>
 - management of old videos<br>
+- watch old videos<br>
+- watch photos<br>
 
 <b>Phone</b>
 - <i>When not reading articles or looking at pictures.</i>
 - chat on the phone<br>
+- adb<br>
+- app management<br>
 - fix phone<br>
 - phone software modification<br>
-- adb<br>
 - sim management<br>
-- app management<br>
 - social media<br>
 
 <b>Relax</b>
 - walk: if not commute<br>
-- boat<br>
 - beach<br>
 - blood donation, medical examination, hair cut: if not talking or using the phone<br>
+- boat<br>
 - listen to graduation of a friend<br>
 - music: not podcast<br>
-- think: lie on the sofa<br>
 - spa, sauna if not taking<br>
+- think: lie on the sofa<br>
 
 <b>Sleep</b>
 - <i>If during the day</i><br>
 
 <b>Talk</b>
 - call<br>
+- car: with friends<br>
 - help a friend: if not study, personal development<br>
 - help dad<br>
 - help neighbor<br>
-- car: with friends<br>
-- vaccine with friends<br>
 - medical examination: taking with doctor<br>
-- play: with snow balls<br>
 - play: with board game<br>
+- play: with snow balls<br>
+- vaccine with friends<br>
 
 ## Sport
 
