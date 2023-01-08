@@ -2,7 +2,7 @@
 
 <b>Organization</b>
 - bank payments, paypal, pec<br>
-- expense tracking proje<br>
+- expense tracking project<br>
 - investment: if not learning new notions<br>
 - taxes<br>
 - isee, borsa di studio<br>
@@ -174,6 +174,7 @@
 
 
 ## Sport
+
 <b>Beach volleyball</b><br>
 <b>Bike</b><br>
 - <i>Done for sport, not commuting</i>
@@ -186,3 +187,8 @@
 <b>Ski</b><br>
 <b>Workout</b><br>
 - Gym
+
+## Study
+
+<b><i>Specific Course</i></b>
+- e.g. Algorithms, Machine learning
