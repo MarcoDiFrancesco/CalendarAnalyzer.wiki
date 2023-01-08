@@ -47,9 +47,13 @@
 <i>If not talking with anyone, otherwise it is preceded by 'Spare Time → Talk'</i>
 
 <b>Bike</b><br>
+
 <b>Bus</b><br>
+
 <b>Car</b>
+
 <b>Train</b><br>
+
 <b>Scooter</b>
 - ryde
 
@@ -72,7 +76,9 @@
 ## Entertainment
 
 <b>Cinema</b><br>
+
 <b>Game</b><br>
+
 <b>Movie</b><br>
 
 <b>TV</b>
@@ -136,7 +142,7 @@
 - management of old videos<br>
 
 <b>Phone</b>
-<i>When not reading articles or looking at pictures.</i>
+- <i>When not reading articles or looking at pictures.</i>
 - chat on the phone<br>
 - fix phone<br>
 - phone software modification<br>
@@ -158,7 +164,6 @@
 <b>Sleep</b>
 - <i>If during the day</i><br>
 
-
 <b>Talk</b>
 - call<br>
 - help a friend: if not study, personal development<br>
@@ -170,20 +175,25 @@
 - play: with snow balls<br>
 - play: with board game<br>
 
-
-
 ## Sport
 
 <b>Beach volleyball</b><br>
+
 <b>Bike</b><br>
 - <i>Done for sport, not commuting</i>
 
 <b>Bouldering</b><br>
+
 <b>Dance</b><br>
+
 <b>Gym</b><br>
+
 <b>Ping pong</b><br>
+
 <b>Run</b><br>
+
 <b>Ski</b><br>
+
 <b>Workout</b><br>
 - Gym
 
