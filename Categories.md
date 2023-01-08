@@ -57,7 +57,7 @@
 
 ## Eat
 
-*Meals include wash dishes if the two things are sequential*
+<i>Meals include wash dishes if the two things are sequential</i>
 
 <details>
 <summary>Breakfast</summary>
@@ -98,7 +98,7 @@
 
 <details>
 <summary>Learn</summary>
-*Non-typing on the keyboard learning*
+<i>Non-typing on the keyboard learning</i>
 - non-university courses: machine learning, leet code<br>
 - seminar, workshop, fbk courses<br>
 - muse museum<br>
@@ -110,7 +110,7 @@
 
 <details>
 <summary>Linux</summary>
-*Everything related to typing while learning, including little projects, excluding for leet code.*
+<i>Everything related to typing while learning, including little projects, excluding for leet code.</i>
 - code: coding language, not related to a project<br>
 - git: not only reading<br>
 - collab, heroku, firebase, twilio<br>
@@ -166,7 +166,7 @@
 
 <details>
 <summary>Phone</summary>
-*When not reading articles or looking at pictures.*
+<i>When not reading articles or looking at pictures.</i>
 - chat on the phone<br>
 - fix phone<br>
 - phone software modification<br>
