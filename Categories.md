@@ -1,3 +1,16 @@
+# Categorization strategy
+
+**Calendar**: data is collected in 9 different calendars. _For example Chores, Sport, Study etc._  
+
+**Event**: each calendar contains multiple events. _For example Shop, Lunch, YouTube etc._
+
+
+
+
+
+
+# Category names
+
 ## Chores
 
 <b>Organization</b>
