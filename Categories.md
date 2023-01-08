@@ -95,6 +95,7 @@
 ## Personal development
 
 <b><i>Specific project</i></b>
+- <i>e.g. Calendar Analyzer, Kide bot</i>
 - article: both reading and writing<br>
 - raspberry: if it involves project's setup<br>
 
@@ -135,6 +136,7 @@
 ## Spare time
 
 <b>Call Susanna</b><br>
+- <i>If in presence 'Spare time → Talk'</i>
 
 <b>Memories</b>
 - watch photos<br>
@@ -180,7 +182,7 @@
 <b>Beach volleyball</b><br>
 
 <b>Bike</b><br>
-- <i>Done for sport, not commuting</i>
+- <i>If done for sport, not commuting</i>
 
 <b>Bouldering</b><br>
 
@@ -200,4 +202,4 @@
 ## Study
 
 <b><i>Specific Course</i></b>
-- e.g. Algorithms, Machine learning
+- <i>e.g. Algorithms, Machine learning</i>
