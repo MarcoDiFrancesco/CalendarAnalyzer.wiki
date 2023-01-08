@@ -75,7 +75,7 @@ Game<br>
 Movie<br>
 
 <b>TV</b>
-<i>If not watching movie</i>
+- <i>If not watching movie</i>
 
 <b>YouTube</b>
 - Twitch<br>
@@ -83,7 +83,7 @@ Movie<br>
 ## Personal care
 
 <b>Shower</b>
-- Dress up after shower<br>
+- dress up: if after shower<br>
 
 ## Personal development
 
@@ -96,7 +96,7 @@ Movie<br>
 - linkedin<br>
 
 <b>Learn</b>
-<i>Non-typing on the keyboard learning</i><br>
+- <i>Non-typing on the keyboard learning</i><br>
 - non-university courses: machine learning, leet code<br>
 - seminar, workshop, fbk courses<br>
 - muse museum<br>
@@ -106,7 +106,7 @@ Movie<br>
 - economy<br>
 
 <b>Linux</b>
-<i>Everything related to typing while learning, including little projects, excluding for leet code.</i>
+- <i>Everything related to typing while learning, including little projects, excluding for leet code.</i>
 - code: coding language, not related to a project<br>
 - git: not only reading<br>
 - collab, heroku, firebase, twilio<br>
@@ -172,15 +172,16 @@ Call Susanna<br>
 
 
 ## Sport
-Beach volleyball<br>
-Bike<br>
-Bouldering<br>
-Dance<br>
-Gym<br>
-Ping pong<br>
-Run<br>
-Ski<br>
-Workout<br>
+<b>Beach volleyball</b><br>
+<b>Bike</b><br>
+<b>Bouldering</b><br>
+<b>Dance</b><br>
+<b>Gym</b><br>
+<b>Ping pong</b><br>
+<b>Run</b><br>
+<b>Ski</b><br>
+<b>Workout</b><br>
+- Gym
 
 <!--
 <b>TOREPLACE</b>
