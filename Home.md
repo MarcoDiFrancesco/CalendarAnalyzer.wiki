@@ -6,6 +6,11 @@
 
 **[Get calendar link](Get-calendar-link)**
 - How do I download directly from Google Calendar the ICS?
+- Get the link that looks like this
+
+```
+https://calendar.google.com/calendar/ical/xxxxxxxxxxxxxxxxxxxxxxxxxx
+```
 
 ---
 
