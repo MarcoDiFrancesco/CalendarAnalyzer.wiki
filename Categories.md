@@ -1,7 +1,6 @@
 ## Chores
 
-<details>
-<summary>Organization</summary>
+<b>Organization</b>
 - bank payments, paypal, pec<br>
 - expense tracking proje<br>
 - investment: if not learning new notions<br>
@@ -23,20 +22,16 @@
 - birthday organization<br>
 - propositi<br>
 - gym plan<br>
-</details>
 
-<details>
-<summary>Shop</summary>
+<b>Shop</b>
 - groceries (grocery)<br>
 - online shopping<br>
   - ikea<br>
 - amazon return, refund, warranty<br>
 - game purchase<br>
 - sell, shipping<br>
-</details>
 
-<details>
-<summary>Tidy up</summary>
+<b>Tidy up</b>
 - preparation: if far from breakfast or more than 30 mins<br>
 - house, tidy up room<br>
 - dressing table, wash dishes: if isolated from meals<br>
@@ -47,41 +42,31 @@
 - sew<br>
 - wrap presents<br>
 - clean: bathroom, kitchen<br>
-</details>
 
 ## Commute
 
-Bike<br>
-Bus<br>
-Car<br>
-Train<br>
-
-<details>
-<summary>Scooter</summary>
+<b>Bike</b><br>
+<b>Bus</b><br>
+<b>Car</b><br>
+<b>Train</b><br>
+<b>Scooter</b>
 - ryde
-</details>
 
-Walk<br>
+<b>Walk</b><br>
 
 ## Eat
 
 <i>Meals include wash dishes if the two things are sequential</i>
 
-<details>
-<summary>Breakfast</summary>
+<b>Breakfast</b>
 - brunch, snack (if before 12:00)<br>
 - preparation: if right after breakfast and lasts for 30 mins<br>
-</details>
 
-<details>
-<summary>Lunch</summary>
+<b>Lunch</b>
 - snack (if <= 16:00)<br>
-</details>
 
-<details>
-<summary>Dinner</summary>
+<b>Dinner</b>
 - snack (if > 16:00)<br>
-</details>
 
 ## Entertainment
 
@@ -89,39 +74,28 @@ Cinema<br>
 Game<br>
 Movie<br>
 
-<details>
-<summary>TV</summary>
+<b>TV</b>
 <i>If not watching movie</i>
-</details>
 
-<details>
-<summary>YouTube</summary>
+<b>YouTube</b>
 - Twitch<br>
-</details>
 
 ## Personal care
 
-<details>
-<summary>Shower</summary>
+<b>Shower</b>
 - Dress up after shower<br>
-</details>
 
 ## Personal development
 
-<details>
-<summary><i>Specific project</i></summary>
+<b><i>Specific project</i></b>
 - article: both reading and writing<br>
 - raspberry: if it involves project's setup<br>
-</details>
 
-<details>
-<summary>CV</summary>
+<b>CV</b>
 - update social profiles<br>
 - linkedin<br>
-</details>
 
-<details>
-<summary>Learn</summary>
+<b>Learn</b>
 <i>Non-typing on the keyboard learning</i><br>
 - non-university courses: machine learning, leet code<br>
 - seminar, workshop, fbk courses<br>
@@ -130,10 +104,8 @@ Movie<br>
 - podcast<br>
 - trading, investment articles<br>
 - economy<br>
-</details>
 
-<details>
-<summary>Linux</summary>
+<b>Linux</b>
 <i>Everything related to typing while learning, including little projects, excluding for leet code.</i>
 - code: coding language, not related to a project<br>
 - git: not only reading<br>
@@ -152,21 +124,17 @@ Movie<br>
 - internet setup<br>
 - raspberry: for smaller projects or network setup<br>
 - hacktoberfest<br>
-</details>
 
 ## Spare time
 
 Call Susanna<br>
 
-<details>
-<summary>Memories</summary>
+<b>Memories</b>
 - watch photos<br>
 - watch old videos<br>
 - management of old videos<br>
-</details>
 
-<details>
-<summary>Phone</summary>
+<b>Phone</b>
 <i>When not reading articles or looking at pictures.</i>
 - chat on the phone<br>
 - fix phone<br>
@@ -175,10 +143,8 @@ Call Susanna<br>
 - sim management<br>
 - app management<br>
 - social media<br>
-</details>
 
-<details>
-<summary>Relax</summary>
+<b>Relax</b>
 - walk: if not commute<br>
 - boat<br>
 - beach<br>
@@ -187,16 +153,12 @@ Call Susanna<br>
 - music: not podcast<br>
 - think: lie on the sofa<br>
 - spa, sauna if not taking<br>
-</details>
 
-<details>
-<summary>Sleep</summary>
+<b>Sleep</b>
 <i>If during the day</i><br>
-</details>
 
 
-<details>
-<summary>Talk</summary>
+<b>Talk</b>
 - call<br>
 - help a friend: if not study, personal development<br>
 - help dad<br>
@@ -206,7 +168,6 @@ Call Susanna<br>
 - medical examination: taking with doctor<br>
 - play: with snow balls<br>
 - play: with board game<br>
-</details>
 
 
 
@@ -222,8 +183,6 @@ Ski<br>
 Workout<br>
 
 <!--
-<details>
-<summary>TOREPLACE</summary>
+<b>TOREPLACE</b>
 - TOREPLACE<br>
-</details>
 -->
