@@ -1,3 +1,9 @@
+<p align="center">
+<kbd>
+<img src="https://user-images.githubusercontent.com/7454137/211304987-64d82039-e0b1-487d-ae4e-3d809678f907.png" width=600>
+</kbd>
+</p>
+
 ## Number of activities
 There must be **one and only one activity at a time**:
 - why not 2 activities: oftentimes I thought that writing down 2 categories at once to balance the problem of Lunch and YouTube was a solution, but the analysis of this type of data would require more effort, not only programmatically but also theoretically, giving more importance to the single activities compared to the multiple ones, then there would be a problem if I write down just few activities overlapping.
