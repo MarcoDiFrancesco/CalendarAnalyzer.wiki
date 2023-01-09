@@ -1,3 +1,9 @@
+<p align="center">
+<kbd>
+<img src="https://user-images.githubusercontent.com/7454137/211304987-64d82039-e0b1-487d-ae4e-3d809678f907.png" width=600>
+</kbd>
+</p>
+
 # Categorization strategy
 
 **Calendar**: data is collected in 9 different calendars. _For example Chores, Sport, Study etc._  
