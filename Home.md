@@ -4,6 +4,12 @@
 
 ---
 
+**[Categorization rules](Categorization-rules)**
+- What are the goals of these categories?
+- How ofter data was collected?
+
+---
+
 **[Get calendar link](Get-calendar-link)**
 - How do I download directly from Google Calendar the ICS?
 - Get the link that looks like this
