@@ -8,15 +8,25 @@
 - too specific: e.g. Hair Cut collects less than 1 hour in average per month, what should I do with this information?
 - too general: e.g. Work collects mutiple projects, would have been nice to split them in advance.
 
-### Regrets
+*Night: during the night there is no event, it is considered to be sleep.
 
-Coming back, I would have not categorized:
+## Calendar names
+
+Order by importance, precedence is given to first ones:
+- Study - Work
+- Personal development
+- Chores - Eat - Personal care - Sport
+- Entertainment
+- Commute
+- Spare time
+
+Going back, I would have not categorized:
 - **meals**: instead I would have written what I was doing in that moment, like reading news and computer science article in the morning or talking in the evening. Information from meals is limited, obviously it is interesting to understand in what time I ate, but would be more interesting to have the information about when I read articles, talked or watched YouTube videos.
 - **transports**: same thing, I lost the information on when I studyed or entertained myself. In these 2 cases it sounds like I’m forgiving myself for watching videos during dinner or lunch, and that is not the purpose of my project.
 
 Solution: when finding event names the question should be "what am I focusing my attention on?" Instead of "what am I going?".
 
-# Category names
+# Event names
 
 ## Chores
 
